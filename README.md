@@ -22,6 +22,10 @@ A Python FastAPI application leveraging LangChain and Google Cloud's Vertex AI f
 - uv package manager
 - Google Cloud credentials (for Vertex AI and Cloud Storage access)
 
+## Deploying to Google Cloud
+
+Pushes to `main` deploy to Cloud Run via `.github/workflows/deploy.yaml`. GitHub signs in to Google Cloud with Workload Identity Federation, so **no service-account JSON key is needed**. Required GitHub secrets: `GCP_PROJECT_ID`, `GCP_PROJECT_NUMBER`, `GOOGLE_API_KEY`. See [DEPLOY.md](DEPLOY.md) for the full setup.
+
 ## Installation
 
 1. **Clone the repository:**
